@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is the standard deduction for single filers in 2023?",
+    "expected_source": "i1040gi.pdf",
+    "expected_type": "definition"
+  },
+  {
+    "question": "What was the average tax rate for Corporations in California in 2022?",
+    "expected_source": "tax_data.csv",
+    "expected_type": "aggregation"
+  },
+  {
+    "question": "Which deduction types can Individuals claim?",
+    "expected_source": "hybrid",
+    "expected_type": "relationship"
+  },
+  {
+    "question": "When is the due date for filing Form 1040 in 2024?",
+    "expected_source": "i1040gi.pdf",
+    "expected_type": "definition"
+  },
+  {
+    "question": "Compare tax rates between Partnerships and Corporations",
+    "expected_source": "tax_data.csv",
+    "expected_type": "aggregation"
+  },
+  {
+    "question": "What deductions are related to education?",
+    "expected_source": "hybrid",
+    "expected_type": "relationship"
+  },
+  {
+    "question": "How much total tax did Non-Profits owe in 2021?",
+    "expected_source": "tax_data.csv",
+    "expected_type": "aggregation"
+  },
+  {
+    "question": "What is the standard deduction for married filing jointly in 2023?",
+    "expected_source": "i1040gi.pdf",
+    "expected_type": "definition"
+  },
+  {
+    "question": "What income sources are available for Trusts in the tax data?",
+    "expected_source": "hybrid",
+    "expected_type": "relationship"
+  },
+  {
+    "question": "Explain the child tax credit for 2023",
+    "expected_source": "i1040gi.pdf",
+    "expected_type": "definition"
+  },
+  {
+    "question": "What is the total taxable income for Individuals in Texas in 2020?",
+    "expected_source": "tax_data.csv",
+    "expected_type": "aggregation"
+  }
+]
